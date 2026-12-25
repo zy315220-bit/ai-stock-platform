@@ -1,46 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T03:01:14.542454+00:00",
+  "generated_at_utc": "2026-12-25T17:39:04.463409+00:00",
   "symbol_count": 20,
   "eligible_symbol_count": 0,
   "blocked_symbol_count": 20,
   "top_bottlenecks": [
     {
       "reason": "cscv_pbo_failed",
-      "symbol_count": 19
+      "symbol_count": 18
     },
     {
       "reason": "bull_bear_robustness_failed",
-      "symbol_count": 15
-    },
-    {
-      "reason": "deflated_sharpe_failed",
-      "symbol_count": 15
-    },
-    {
-      "reason": "psr_mintrl_bootstrap_failed",
-      "symbol_count": 15
-    },
-    {
-      "reason": "validation_gate_not_ready",
       "symbol_count": 13
     },
     {
+      "reason": "deflated_sharpe_failed",
+      "symbol_count": 13
+    },
+    {
+      "reason": "psr_mintrl_bootstrap_failed",
+      "symbol_count": 13
+    },
+    {
+      "reason": "validation_gate_not_ready",
+      "symbol_count": 11
+    },
+    {
       "reason": "no_validation_survivor",
-      "symbol_count": 5
+      "symbol_count": 7
     },
     {
       "reason": "walk_forward_stability_failed",
-      "symbol_count": 4
+      "symbol_count": 5
     }
   ],
   "model_selection_state_counts": {
     "cscv_pbo": {
-      "failed": 19,
-      "pass": 1
+      "failed": 18,
+      "pass": 2
     },
     "hansen_spa": {
-      "failed": 20
+      "failed": 19,
+      "unavailable": 1
     }
   },
   "research_priority_observer": [
@@ -124,14 +125,12 @@
       "stock_code": "00919",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
@@ -232,17 +231,11 @@
       "stock_code": "2345",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
-        "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
+        "no_validation_survivor",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
-        "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
+        "no_validation_survivor",
         "cscv_pbo_failed"
       ],
       "model_selection_state": {
@@ -270,17 +263,11 @@
       "stock_code": "2382",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
-        "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
+        "no_validation_survivor",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
-        "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
+        "no_validation_survivor",
         "cscv_pbo_failed"
       ],
       "model_selection_state": {
@@ -317,18 +304,16 @@
         "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
-        "cscv_pbo_failed_or_unavailable"
+        "deflated_sharpe_failed"
       ],
       "normalized_reasons": [
         "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
-        "cscv_pbo_failed"
+        "deflated_sharpe_failed"
       ],
       "model_selection_state": {
-        "cscv_pbo": "failed",
+        "cscv_pbo": "pass",
         "hansen_spa": "failed"
       }
     },
@@ -336,35 +321,33 @@
       "stock_code": "2615",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
-        "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
+        "no_validation_survivor",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
-        "psr_mintrl_bootstrap_failed",
-        "deflated_sharpe_failed",
+        "no_validation_survivor",
         "cscv_pbo_failed"
       ],
       "model_selection_state": {
         "cscv_pbo": "failed",
-        "hansen_spa": "failed"
+        "hansen_spa": "unavailable"
       }
     },
     {
       "stock_code": "2881",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
+        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
+        "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
+        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
+        "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed"
@@ -379,14 +362,12 @@
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
         "bull_bear_robustness_failed",
-        "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
         "bull_bear_robustness_failed",
-        "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed"
@@ -452,11 +433,19 @@
       "stock_code": "3711",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "no_validation_survivor",
+        "validation_gate_not_ready",
+        "bull_bear_robustness_failed",
+        "walk_forward_stability_failed",
+        "psr_mintrl_bootstrap_failed",
+        "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "no_validation_survivor",
+        "validation_gate_not_ready",
+        "bull_bear_robustness_failed",
+        "walk_forward_stability_failed",
+        "psr_mintrl_bootstrap_failed",
+        "deflated_sharpe_failed",
         "cscv_pbo_failed"
       ],
       "model_selection_state": {

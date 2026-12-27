@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T16:53:48.337280+00:00",
+  "generated_at_utc": "2026-12-27T02:06:22.020989+00:00",
   "symbol_count": 20,
   "eligible_symbol_count": 0,
   "blocked_symbol_count": 20,
@@ -10,24 +10,24 @@
       "symbol_count": 19
     },
     {
-      "reason": "bull_bear_robustness_failed",
-      "symbol_count": 11
-    },
-    {
       "reason": "deflated_sharpe_failed",
-      "symbol_count": 11
+      "symbol_count": 13
     },
     {
       "reason": "psr_mintrl_bootstrap_failed",
-      "symbol_count": 11
+      "symbol_count": 13
+    },
+    {
+      "reason": "bull_bear_robustness_failed",
+      "symbol_count": 12
     },
     {
       "reason": "validation_gate_not_ready",
-      "symbol_count": 10
+      "symbol_count": 12
     },
     {
       "reason": "no_validation_survivor",
-      "symbol_count": 9
+      "symbol_count": 7
     },
     {
       "reason": "walk_forward_stability_failed",
@@ -40,15 +40,14 @@
       "pass": 1
     },
     "hansen_spa": {
-      "failed": 19,
-      "unavailable": 1
+      "failed": 20
     }
   },
   "research_priority_observer": [
     "cscv_pbo_failed",
-    "bull_bear_robustness_failed",
     "deflated_sharpe_failed",
     "psr_mintrl_bootstrap_failed",
+    "bull_bear_robustness_failed",
     "validation_gate_not_ready"
   ],
   "feedback_policy": "OBSERVATION_ONLY: validation/holdout diagnostics must not feed candidate generation or train-memory adaptation",
@@ -159,7 +158,6 @@
       "raw_reasons": [
         "validation_gate_not_ready",
         "bull_bear_robustness_failed",
-        "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
@@ -167,7 +165,6 @@
       "normalized_reasons": [
         "validation_gate_not_ready",
         "bull_bear_robustness_failed",
-        "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed"
@@ -181,11 +178,19 @@
       "stock_code": "2317",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "no_validation_survivor",
+        "validation_gate_not_ready",
+        "bull_bear_robustness_failed",
+        "walk_forward_stability_failed",
+        "psr_mintrl_bootstrap_failed",
+        "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "no_validation_survivor",
+        "validation_gate_not_ready",
+        "bull_bear_robustness_failed",
+        "walk_forward_stability_failed",
+        "psr_mintrl_bootstrap_failed",
+        "deflated_sharpe_failed",
         "cscv_pbo_failed"
       ],
       "model_selection_state": {
@@ -220,14 +225,12 @@
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
         "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
         "validation_gate_not_ready",
-        "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed"
@@ -311,22 +314,29 @@
       "stock_code": "2615",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "no_validation_survivor",
+        "validation_gate_not_ready",
+        "bull_bear_robustness_failed",
+        "psr_mintrl_bootstrap_failed",
+        "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "no_validation_survivor",
+        "validation_gate_not_ready",
+        "bull_bear_robustness_failed",
+        "psr_mintrl_bootstrap_failed",
+        "deflated_sharpe_failed",
         "cscv_pbo_failed"
       ],
       "model_selection_state": {
         "cscv_pbo": "failed",
-        "hansen_spa": "unavailable"
+        "hansen_spa": "failed"
       }
     },
     {
       "stock_code": "2881",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
+        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
@@ -334,6 +344,7 @@
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
+        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "walk_forward_stability_failed",
         "psr_mintrl_bootstrap_failed",
@@ -349,14 +360,12 @@
       "stock_code": "2882",
       "eligible_for_one_shot_holdout": false,
       "raw_reasons": [
-        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
         "cscv_pbo_failed_or_unavailable"
       ],
       "normalized_reasons": [
-        "validation_gate_not_ready",
         "bull_bear_robustness_failed",
         "psr_mintrl_bootstrap_failed",
         "deflated_sharpe_failed",
